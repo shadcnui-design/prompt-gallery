@@ -1,6 +1,9 @@
 import * as React from "react";
+import OnboardingStep1PageShadcn from "@/templates/onboarding/OnboardingStep1PageShadcn";
+import OnboardingStep2PageShadcn from "@/templates/onboarding/OnboardingStep2PageShadcn";
+import OnboardingStep3PageShadcn from "@/templates/onboarding/OnboardingStep3PageShadcn";
+import TasksEmptyPageShadcn from "@/templates/dashboard-01/TasksEmptyPageShadcn";
 
-// Define the Template type
 export type Template = {
   slug: string;
   name: string;
@@ -8,15 +11,29 @@ export type Template = {
   description?: string;
 };
 
-// Import your templates here.
-// For now, we'll create a placeholder since we have no real templates yet.
-import HelloWorld from "@/templates/HelloWorld";
-
 export const registry: Template[] = [
   {
-    slug: "hello-world",
-    name: "Hello World",
-    component: HelloWorld,
-    description: "A simple hello world template to verify the setup.",
+    slug: "onboarding-step-1",
+    name: "Onboarding Step 1",
+    component: OnboardingStep1PageShadcn,
+    description: "Onboarding Step 1",
+  },
+  {
+    slug: "onboarding-step-2",
+    name: "Onboarding Step 2",
+    component: OnboardingStep2PageShadcn,
+    description: "Onboarding Step 2",
+  },
+  {
+    slug: "onboarding-step-3",
+    name: "Onboarding Step 3",
+    component: OnboardingStep3PageShadcn,
+    description: "Onboarding Step 3",
+  },
+  {
+    slug: "dashboard-01-tasks-empty",
+    name: "Dashboard 01 Tasks Empty",
+    component: TasksEmptyPageShadcn,
+    description: "Dashboard 01 Tasks Empty",
   },
 ];
